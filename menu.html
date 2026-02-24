@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Gelato - Menú</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Barra de navegación -->
+    <nav class="navbar">
+        <div class="logo">🍦 El Gelato</div>
+        <div class="menu-toggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="menu.html" class="active">Menú</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Título de página -->
+    <div class="page-header">
+        <h1>Nuestro Menú</h1>
+        <p>Descubre todos nuestros deliciosos sabores artesanales</p>
+    </div>
+
+    <!-- Filtros de categoría -->
+    <div class="filtros-menu">
+        <button class="filtro-btn active" data-categoria="todos">Todos</button>
+        <button class="filtro-btn" data-categoria="crema">Helados de Crema</button>
+        <button class="filtro-btn" data-categoria="sorbetes">Sorbetes</button>
+        <button class="filtro-btn" data-categoria="especiales">Especiales</button>
+    </div>
+
+    <!-- Menú completo -->
+    <section class="menu-completo">
+        <!-- Helados de Crema (8 opciones) -->
+        <div class="categoria-menu" data-categoria="crema">
+            <h2 class="categoria-titulo">🍦 Helados de Crema</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <img src="images/fresa con leche.jpg" alt="Fresa">
+                    <div class="menu-item-info">
+                        <h3>Fresa con Leche</h3>
+                        <p>Suave crema con trozos de fresa fresca</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 12.50</span>
+                            <span>Mediano: s/. 15.50</span>
+                            <span>Grande: s/. 18.50</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/chocolate suizo.jpg" alt="Chocolate">
+                    <div class="menu-item-info">
+                        <h3>Chocolate Suizo</h3>
+                        <p>70% cacao, intenso y cremoso</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 12.80</span>
+                            <span>Mediano: s/. 15.80</span>
+                            <span>Grande: s/. 18.80</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/vainilla madagascar.jpg" alt="Vainilla">
+                    <div class="menu-item-info">
+                        <h3>Vainilla Madagascar</h3>
+                        <p>Vainilla pura con puntos negros naturales</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 22.00</span>
+                            <span>Mediano: s/. 25.00</span>
+                            <span>Grande: s/. 28.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/dulce de leche.jpg" alt="Dulce de Leche">
+                    <div class="menu-item-info">
+                        <h3>Dulce de Leche</h3>
+                        <p>Clásico argentino cremoso</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 22.00</span>
+                            <span>Mediano: s/. 25.00</span>
+                            <span>Grande: s/. 28.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/cookies and cream.jpg" alt="Cookies and Cream">
+                    <div class="menu-item-info">
+                        <h3>Cookies and Cream</h3>
+                        <p>Crema de vainilla con trozos de galleta</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 22.00</span>
+                            <span>Mediano: s/. 25.00</span>
+                            <span>Grande: s/. 28.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/menta y chocolate.jpg" alt="Menta">
+                    <div class="menu-item-info">
+                        <h3>Menta con Chocolate</h3>
+                        <p>Refrescante menta con chips de chocolate</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 22.00</span>
+                            <span>Mediano: s/. 25.00</span>
+                            <span>Grande: s/. 28.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/coco cremoso.jpg" alt="Coco">
+                    <div class="menu-item-info">
+                        <h3>Coco Cremoso</h3>
+                        <p>Suave crema de coco rallado</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 22.00</span>
+                            <span>Mediano: s/. 25.00</span>
+                            <span>Grande: s/. 28.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/avellana.jpg" alt="Avellana">
+                    <div class="menu-item-info">
+                        <h3>Avellana Italiana</h3>
+                        <p>Crema de avellanas con trocitos</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 22.00</span>
+                            <span>Mediano: s/. 25.00</span>
+                            <span>Grande: s/. 28.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sorbetes (8 opciones) -->
+        <div class="categoria-menu" data-categoria="sorbetes">
+            <h2 class="categoria-titulo">🍧 Sorbetes (Sin Leche)</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <img src="images/sorbete limon.jpg" alt="Limón">
+                    <div class="menu-item-info">
+                        <h3>Limón</h3>
+                        <p>Refrescante, con ralladura de limón</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 22.00</span>
+                            <span>Mediano: s/. 25.00</span>
+                            <span>Grande: s/. 28.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/sorbete maracuya.jpg" alt="Maracuyá">
+                    <div class="menu-item-info">
+                        <h3>Maracuyá</h3>
+                        <p>Tropical y ligeramente ácido</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 22.00</span>
+                            <span>Mediano: s/. 25.00</span>
+                            <span>Grande: s/. 28.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/sorbete de mango.jpg" alt="Mango">
+                    <div class="menu-item-info">
+                        <h3>Mango</h3>
+                        <p>Pulpa natural, sabor intenso</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 22.00</span>
+                            <span>Mediano: s/. 25.00</span>
+                            <span>Grande: s/. 28.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/sorbete de frutilla.jpg" alt="Frutilla">
+                    <div class="menu-item-info">
+                        <h3>Frutilla</h3>
+                        <p>Con trozos de frutilla natural</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 15.00</span>
+                            <span>Mediano: s/. 18.00</span>
+                            <span>Grande: s/. 20.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/ sorbete piña colada.jpg" alt="Piña">
+                    <div class="menu-item-info">
+                        <h3>Piña Colada</h3>
+                        <p>Sorbete de piña con un toque de coco</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 12.00</span>
+                            <span>Mediano: s/. 15.00</span>
+                            <span>Grande: s/. 20.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/sorbete de frambuesa.jpg" alt="Frambuesa">
+                    <div class="menu-item-info">
+                        <h3>Frambuesa</h3>
+                        <p>Sorbete de frambuesas silvestres</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 12.00</span>
+                            <span>Mediano: s/. 15.00</span>
+                            <span>Grande: s/. 20.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/sorbete de naranja.jpg" alt="Naranja">
+                    <div class="menu-item-info">
+                        <h3>Naranja</h3>
+                        <p>Sorbete de naranja natural</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 12.00</span>
+                            <span>Mediano: s/. 15.00</span>
+                            <span>Grande: s/. 20.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/sorbete de sandia.jpg" alt="Sandía">
+                    <div class="menu-item-info">
+                        <h3>Sandía</h3>
+                        <p>Sorbete refrescante de sandía</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 12.00</span>
+                            <span>Mediano: s/. 15.00</span>
+                            <span>Grande: s/. 20.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Especialidades (8 opciones) -->
+        <div class="categoria-menu" data-categoria="especiales">
+            <h2 class="categoria-titulo">✨ Especialidades de la Casa</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <img src="images/dulce de leche granisado.jpg" alt="Dulce de Leche Granizado">
+                    <div class="menu-item-info">
+                        <h3>Dulce de Leche Granizado</h3>
+                        <p>Clásico con crujiente de chocolate</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 12.00</span>
+                            <span>Mediano: s/. 15.00</span>
+                            <span>Grande: s/. 20.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/tramontana.jpg" alt="Tramontana">
+                    <div class="menu-item-info">
+                        <h3>Tramontana</h3>
+                        <p>Chocolate blanco, almendras y cerezas</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 12.00</span>
+                            <span>Mediano: s/. 15.00</span>
+                            <span>Grande: s/. 20.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/cookieas dream.jpg" alt="Cookie Dreams">
+                    <div class="menu-item-info">
+                        <h3>Cookie Dreams</h3>
+                        <p>Masa de galleta con trozos de brownie</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 12.00</span>
+                            <span>Mediano: s/. 15.00</span>
+                            <span>Grande: s/. 20.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/pistacho.jpg" alt="Pistacho">
+                    <div class="menu-item-info">
+                        <h3>Pistacho Italiano</h3>
+                        <p>Pistachos 100% naturales</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 12.00</span>
+                            <span>Mediano: s/. 15.00</span>
+                            <span>Grande: s/. 20.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/tiramisu.jpg" alt="Tiramisú">
+                    <div class="menu-item-info">
+                        <h3>Tiramisú</h3>
+                        <p>Mascarpone, café y cacao</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 12.00</span>
+                            <span>Mediano: s/. 15.00</span>
+                            <span>Grande: s/. 20.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/stracciatella.jpg" alt="Stracciatella">
+                    <div class="menu-item-info">
+                        <h3>Stracciatella</h3>
+                        <p>Crema con trozos de chocolate</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 12.00</span>
+                            <span>Mediano: s/. 15.00</span>
+                            <span>Grande: s/. 20.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/nutella.jpg" alt="Nutella">
+                    <div class="menu-item-info">
+                        <h3>Nutella</h3>
+                        <p>Crema de avellanas con cacao</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 12.00</span>
+                            <span>Mediano: s/. 15.00</span>
+                            <span>Grande: s/. 20.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/red velvet.jpg" alt="Red Velvet">
+                    <div class="menu-item-info">
+                        <h3>Red Velvet</h3>
+                        <p>Crema de queso con bizcocho rojo</p>
+                        <div class="menu-item-precio">
+                            <span>Pequeño: s/. 12.00</span>
+                            <span>Mediano: s/. 15.00</span>
+                            <span>Grande: s/. 20.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>El Gelato</h3>
+                <p>Helados artesanales desde 2016</p>
+            </div>
+            <div class="footer-section">
+                <h3>Enlaces rápidos</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="menu.html">Menú</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Síguenos</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 El Gelato - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <!-- Botón WhatsApp -->
+    <a href="https://wa.me/51962096025" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
